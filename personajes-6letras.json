@@ -1,5 +1,5 @@
 [
-  "Lobezno",
+  "Wolverine",
   "Legión",
   "Nébula",
   "Electro",
@@ -20,7 +20,7 @@
   "Ultrón",
   "Elektra",
   "Mantis",
-  "Coloso",
+  "Colossus",
   "Medusa",
   "Crystal",
   "Carnage",
@@ -29,7 +29,7 @@
   "Domino",
   "Phastos",
   "Kingpin",
-  "Júbilo",
+  "Jubilee",
   "Buitre",
   "Sentry",
   "Makkari",
@@ -42,7 +42,7 @@
   "Banshee",
   "Thanos",
   "Morbius",
-  "Pícara",
+  "Rogue",
   "Patriot",
   "Madrox",
   "Chacal",
@@ -51,5 +51,9 @@
   "Visión",
   "Skurge",
   "Attuma",
-  "Gambito"
+  "Gambito",
+  "Thor",
+  "Hulk",
+  "Doom",
+  "Spiderman"
 ]
